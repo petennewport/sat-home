@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAT Home Edition is the personal-use edition of Security Audit Toolkit for Windows.">
+  <title>SAT Home Edition | Security Audit Toolkit</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="download.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-row">
+      <a class="brand" href="./">Security Audit Toolkit</a>
+      <a href="home-license.txt">Home license</a>
+    </div>
+  </header>
+
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">SAT Home Edition</h1>
+      <p>Free for personal, non-commercial use on Windows computers you own.</p>
+    </section>
+
+    <div class="workspace">
+      <section class="terms" aria-labelledby="terms-title">
+        <h2 id="terms-title">Personal use license</h2>
+        <ul class="terms-list">
+          <li>Install SAT on Windows computers you own for personal use. Work, business, client, and organizational use is outside the Home license.</li>
+          <li>Keep a private backup of the installer and share a link to this page. Extra copies, changes to SAT program files, repackaging, and redistribution require prior written permission, subject to applicable law and third-party license rights.</li>
+          <li>You are responsible for how you use SAT and what you change on your computer. Review findings and back up important files before making changes.</li>
+        </ul>
+        <p class="disclaimer">To the extent permitted by law, SAT is provided “as is” without warranties. Peter Newport is not liable for loss or damage to the extent caused by misuse of SAT or by changes you choose to make based on its findings, as permitted by law. Mandatory consumer rights still apply.</p>
+        <a href="home-license.txt">Read the full SAT Home Edition License Agreement</a>
+        <p class="license-status" id="license-status">License version 1.0. For written permission, email <a href="mailto:pete.n.newport@gmail.com">pete.n.newport@gmail.com</a>.</p>
+      </section>
+
+      <section class="download" aria-labelledby="download-title">
+        <h2 id="download-title">Windows installer</h2>
+        <p id="release-status" role="status">Installer coming soon. This page will have the official download when the installer is ready.</p>
+
+        <form id="download-form" data-license-approved="true" data-installer-url="">
+          <label class="agreement">
+            <input id="accept-license" type="checkbox" aria-describedby="license-status" required>
+            <span>I agree to the SAT Home Edition License Agreement.</span>
+          </label>
+          <button id="download-button" type="submit" disabled>Download SAT Home Edition</button>
+        </form>
+        <noscript><p>Turn on JavaScript to use the download button when the installer becomes available. The license can still be read above.</p></noscript>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

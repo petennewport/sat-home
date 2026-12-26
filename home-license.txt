@@ -1,0 +1,110 @@
+SAT HOME EDITION LICENSE AGREEMENT
+
+License version 1.0
+Effective upon acceptance
+Licensor Peter Newport
+Permissions contact pete.n.newport@gmail.com
+Copyright (c) Peter Newport.
+All rights reserved, subject to this agreement and applicable law.
+
+1. What this agreement covers
+
+This agreement is between you and Peter Newport ("Licensor").
+It covers the Security Audit Toolkit Home Edition ("SAT Home"), including
+its official installer or archive, program files, scripts, and bundled
+documentation, subject to Section 4 for third-party components. You accept
+this agreement when you select the option to agree to it.
+
+2. Free personal use
+
+Licensor gives you a nonexclusive, nontransferable license, at no charge,
+to install and use SAT Home on computers you personally own or jointly
+own, solely for your own personal, non-commercial use. SAT Home may not
+be used for work, business, client services, or on behalf of an employer
+or other organization, even on a personal computer. Use outside this
+license requires separate written permission from Licensor.
+
+You may make the copies needed to install, reinstall, and run SAT Home
+as permitted above and keep one unmodified copy of the official installer
+or archive as a private backup. You may use SAT Home's built-in controls
+and change settings as described in its documentation. You may keep and
+use the reports you generate and share them when you have the right to
+share their contents. You may share a link to the official SAT download
+page.
+
+3. Copying, modification, and distribution
+
+Except as this agreement, a separate third-party license, or applicable
+law permits, you must obtain Licensor's prior written permission to:
+
+- Copy any part of SAT Home beyond the copies permitted in Section 2.
+- Edit or adapt SAT Home's program files or scripts, or create a
+  modified version of SAT Home.
+- Repackage, publish, host, upload, sell, give away, or otherwise
+  redistribute SAT Home or its files, whether changed or unchanged.
+- Remove or alter copyright or license notices from copies of SAT Home.
+
+To request permission, email pete.n.newport@gmail.com. Identify what you want
+to copy, change, or distribute and how you plan to use it. Copyright and
+other intellectual property rights remain with their respective owners.
+
+4. Third-party components
+
+Third-party components distributed with SAT Home remain subject to
+their own licenses and notices. The applicable third-party license
+controls your use of that component and any rights it grants you.
+
+5. Your computer and your decisions
+
+You are responsible for how you install and use SAT Home, which systems
+you use it on, and what you do with its reports. Review findings in
+context before acting on them. Confirm that a change is suitable for your
+system and back up important files before changing system settings or
+deleting data. You are responsible for protecting the logs and reports
+you create and for making sure you have permission to share their
+contents.
+
+6. Warranty disclaimer
+
+To the extent permitted by applicable law, SAT Home is provided "as is"
+without any express or implied warranties, including implied warranties
+of merchantability, fitness for a particular purpose, and noninfringement.
+Licensor does not warrant that SAT Home will run without interruption or
+error, work with every configuration, or detect every issue. Any
+mandatory warranties, guarantees, and consumer rights remain in effect.
+
+7. Responsibility for losses
+
+To the extent permitted by applicable law, Licensor is not liable for
+loss or damage to the extent caused by your misuse of SAT Home, use
+outside this license, or actions you take on your computer based on SAT
+Home's findings. This includes loss of data or settings, or interruption
+of computer use, to the extent caused by those actions.
+
+All rights, remedies, and liabilities that applicable law makes
+nonwaivable remain in effect.
+
+8. Updates and support
+
+Licensor provides updates and support at its discretion, subject to
+applicable law. This agreement also applies to updates supplied under it.
+Any new terms for a later release will be presented for acceptance with
+that release.
+
+9. Ending this agreement
+
+You may end this agreement at any time by stopping use of SAT Home,
+uninstalling it, and deleting your retained copies of the software and
+installer. Subject to applicable law, Licensor may end your license if
+you materially breach this agreement. If your license ends, stop using
+SAT Home, uninstall it, and delete the copies you hold, except to the
+extent applicable law permits you to retain or use them. You may keep
+your own reports and data. Any terms that govern ownership, restrictions,
+warranties, or liability continue to apply to the extent permitted by law.
+
+10. If a term cannot be enforced
+
+If a provision is unenforceable under applicable law, the remainder of
+this agreement continues to apply to the extent permitted by law.
+
+For license questions and permission requests, contact pete.n.newport@gmail.com.
